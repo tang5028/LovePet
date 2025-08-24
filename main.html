@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>愛寵物市集</title>
+    <script src="static/main.js"></script>
+    <link rel="stylesheet" href="static/main.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="header-left">
+                <span class="product-name">愛寵物市集</span>
+            </div>
+            <div class="header-right">
+                <div>
+                    <span class="header-item">2025/08/14</span>
+                    <span class="header-item">11:15:13</span>
+                </div>
+                <div>
+                    <span class="header-item" onclick="action()">
+                        操作
+                    </span>
+                    <span class="header-item" onclick="setup()">
+                        設定
+                    </span>
+                    <span class="header-item">
+                        語言
+                    </span>
+                </div>
+            </div>
+        </header>
+        <div class="marquee-container">
+            <div class="marquee-content">
+                🎉 歡迎來到愛寵物市集！ ✨ 本週特價品瘋狂上市：噴水器七折，餵食器六折，各種飼料均有特價，請點進「愛寵物市集」採購。
+            </div>
+        </div>
+
+        <main class="camera-grid">
+            {camera_content}
+        </main>
+    </div>
+    <div id="action-select-container" class="custom-select-container hide-element">
+        <h2>操作</h2>
+        <div class="custom-select">
+            <div class="select-header">
+                <span id="selected_device" class="selected-item placeholder">請選擇設備</span>
+                <span class="select-icon">⌄</span>
+            </div>
+            <div class="select-options">
+                {devices_content}
+            </div>
+        </div>
+
+        <div class="custom-select">
+            <div class="select-header">
+                <span class="selected-item placeholder action-item">請選擇動作</span>
+                <span class="select-icon">⌄</span>
+            </div>
+            <div class="select-options">
+                <div data-value="on">開</div>
+                <div data-value="off">關</div>
+                <div data-value="" class="float-right">^</div>
+            </div>
+        </div>
+        <div class="custom-select">
+            <div class="select-header">
+                <span class="selected-item placeholder input-field">請輸入閾值</span>
+                <span class="select-icon">⌄</span>
+            </div>
+            <div class="select-options">
+                <div class="input-group">
+                    <label for="temperature">溫度：</label>
+                    <input type="text" id="temperature" placeholder="請輸入閾值">
+                </div>
+                <div class="input-group">
+                    <label for="humid">濕度：</label>
+                    <input type="text" id="humid" placeholder="請輸入閾值">
+                </div>
+                <div class="float-right">^</div>
+            </div>
+        </div>
+
+    </div>
+
+    <div id="setup-select-container" class="custom-select-container hide-element">
+        <h2>設定</h2>
+        <div class="custom-select">
+            <div class="select-header">
+                <span class="selected-item placeholder setup-name">設備名稱</span>
+                <span class="select-icon">⌄</span>
+            </div>
+            <div class="select-options">
+               {name_content}
+            </div>
+        </div>
+        <div class="custom-select">
+            <div class="select-header">
+                <span class="selected-item placeholder">設備連接</span>
+                <span class="select-icon">⌄</span>
+            </div>
+            <div class="select-options">
+                <div class="input-group">
+                    <label for="temperature">P1：</label>
+                    <input type="text" id="temperature" placeholder="請輸入名稱">
+                </div>
+                <div class="input-group">
+                    <label for="humid">P2：</label>
+                    <input type="text" id="humid" placeholder="請輸入名稱">
+                </div>
+                <div class="float-right">^</div>
+            </div>
+        </div>
+        <div class="custom-select">
+            <div class="select-header">
+                <span class="selected-item placeholder">設備排程</span>
+                <span class="select-icon">⌄</span>
+            </div>
+            <div class="select-options">
+                <div class="input-group">
+                    <label for="temperature">P1：</label>
+                    <input type="text" id="temperature" placeholder="請輸入名稱">
+                </div>
+                <div class="float-right">^</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

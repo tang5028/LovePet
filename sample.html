@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS 跑馬燈範例</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f4f4;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .marquee-container {
+            width: 80%; /* 跑馬燈的寬度 */
+            max-width: 800px;
+            background-color: #fff;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            padding: 10px;
+            overflow: hidden; /* 隱藏超出容器範圍的內容 */
+        }
+
+        .marquee-content {
+            display: inline-block;
+            white-space: nowrap; /* 確保內容不換行 */
+            padding-left: 100%; /* 讓內容從容器右邊開始顯示 */
+            animation: marquee-scroll 20s linear infinite;
+        }
+        
+        /* 定義跑馬燈的動畫 */
+        @keyframes marquee-scroll {
+            0% {
+                transform: translateX(0);
+            }
+            100% {
+                transform: translateX(-100%);
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="marquee-container">
+    <div class="marquee-content">
+        這是一個使用 CSS 製作的跑馬燈範例。您可以在這裡放入任何動態內容或最新消息！ 🎉 歡迎來到我們的網站！ ✨ 請注意：此為測試訊息。
+    </div>
+</div>
+
+</body>
+</html>
